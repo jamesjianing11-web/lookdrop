@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="cream">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F7F4EE">
+<title>LookDrop｜给 3D 模特换一套，开个惊喜盒</title>
+<meta name="claude:search" content="LookDrop is a fashion mini-game: pick an occasion, style and budget, see a 3D model wearing a full look you can spin, then open a gift box for a chance at a prize. Cream boutique styling with a 3D fitting stage and an animated gift-box unboxing. Works in Chinese and English.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M9 2h14l6 6v22H3V8z%22 fill=%22%23c79f72%22/%3E%3Ccircle cx=%2216%22 cy=%228%22 r=%222.5%22 fill=%22%231c2340%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body id="top">
+<a class="skip" href="#studio">跳到换装工作台</a>
+
+<header class="bar">
+  <a class="logo" href="#top" aria-label="LookDrop 首页">Look<b>Drop</b></a>
+  <div class="chances" id="chances" role="status" aria-live="polite" title="你的剩余参与次数">
+    <span class="chances-label">剩余次数</span>
+    <span class="chances-pips" id="chances-pips" aria-hidden="true"></span>
+    <strong id="chances-num">–</strong>
+  </div>
+  <nav class="bar-nav" aria-label="页面导航">
+    <a href="#studio">换装</a>
+    <a href="#drop">开盒</a>
+    <a href="#closet">我的衣橱</a>
+    <a href="#rules">活动规则</a>
+  </nav>
+  <button class="lang-switch" id="lang-switch" type="button">EN</button>
+</header>
+
+<main>
+  <!-- 首屏幕布：先看封面（玩什么、能得到什么），往下拉，封面收起、玩法介绍展开，再往下是活动主页面 -->
+  <section class="curtain" id="curtain" aria-labelledby="hero-title">
+    <div class="curtain-stick">
+      <div class="cover" id="cover">
+        <div class="cover-copy">
+          <p class="status-chip" id="status-chip"><span class="status-dot"></span><span id="status-text">正在读取活动状态</span></p>
+          <h1 id="hero-title">一身穿搭，<br>一份惊喜</h1>
+          <p class="hero-lead">按场景、风格和预算给 3D 模特换上整套穿搭，拖动转身看每个角度，再开一个惊喜盒，看看这次能带走什么。</p>
+          <div class="cover-cta">
+            <a class="btn btn-ink" href="#studio">开始换装</a>
+            <p class="cover-prize">本场最高 <b id="hero-top-prize">–</b><span id="hero-top-left">名额读取中</span></p>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="style-editorial.webp" alt="穿搭灵感示意：米白衬衫、深棕阔腿裤、乐福鞋和手提包的平铺图" width="1536" height="1024" fetchpriority="high">
+          <figcaption>灵感示意图，非商品实拍</figcaption>
+        </figure>
+        <a class="pull" id="pull" href="#intro"><span>下拉看玩法</span><i aria-hidden="true"></i></a>
+      </div>
+      <div class="intro" id="intro" aria-labelledby="intro-title">
+        <h2 id="intro-title">怎么玩</h2>
+        <ol class="intro-steps">
+          <li><div class="intro-fig intro-duo" id="intro-fig-1"></div><b>选一位 3D 模特</b><p>女士、男士都有，左右拖动就能转身，正面、侧面、背面都看得到。</p></li>
+          <li><div class="intro-fig intro-trio" id="intro-fig-2"></div><b>换上整套穿搭</b><p>选好场景、风格和预算，模特自动换上最合适的一套；不满意就点“换一套”。</p></li>
+          <li><div class="intro-fig intro-box" aria-hidden="true"><span class="gbox gbox-caramel"><span class="gbox-in"><span class="gbox-shadow"></span><span class="gbox-body"><span class="gbox-rib-h"></span><span class="gbox-rib-v"></span></span><span class="gbox-lid-shadow"></span><span class="gbox-lid"><span class="gbox-rib-v"></span></span><span class="gbox-bow"><i></i><i></i><span class="gbox-knot"></span></span><span class="gbox-tag">LookDrop</span></span></span></div>
+            <b>开一个惊喜盒</b><p id="intro-draw">每人有限次机会，各档概率和剩余名额全部公示；没开中也会得到一张穿搭卡。</p></li>
+        </ol>
+        <a class="btn btn-ink intro-go" href="#studio">去换装工作台</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 奖品一览：概率与剩余名额公示 -->
+  <section class="rail-wrap reveal" aria-labelledby="rail-title">
+    <div class="rail-head">
+      <h2 id="rail-title">本场活动奖品一览</h2>
+      <p id="rail-note">各档概率和剩余名额实时更新，抢光的档位会盖上“已抢光”。</p>
+    </div>
+    <div class="rail" id="rail" role="list"></div>
+  </section>
+
+  <!-- 换装工作台 -->
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="studio-head reveal">
+      <h2 id="studio-title">换装工作台</h2>
+      <p>搭配可根据个人喜好修改，不影响中奖概率。</p>
+    </div>
+
+    <div class="atelier">
+      <aside class="panel" aria-label="搭配与造型设置">
+        <h3 class="panel-title" id="controls-title">搭配条件</h3>
+        <form class="controls" id="controls" aria-labelledby="controls-title" onsubmit="return false">
+        <fieldset>
+          <legend>去哪儿穿</legend>
+          <div class="seg" id="scenes" role="radiogroup" aria-label="场景"></div>
+        </fieldset>
+        <fieldset>
+          <legend>想要什么感觉</legend>
+          <div class="swatches" id="styles" role="radiogroup" aria-label="风格"></div>
+        </fieldset>
+        <fieldset class="budget">
+          <legend><span>整套预算</span>
+            <span class="stepper">
+              <button type="button" class="step" data-step="-5" aria-label="预算减少 5 美元">−</button>
+              <output id="budget-out" for="budget">$120</output>
+              <button type="button" class="step" data-step="5" aria-label="预算增加 5 美元">+</button>
+            </span>
+          </legend>
+          <div class="dial" id="dial">
+            <div class="dial-track" aria-hidden="true">
+              <div class="dial-fill" id="dial-fill"></div>
+              <span class="dial-mark dial-min" id="dial-min" title="最便宜的一套"><i></i><em>起搭</em></span>
+              <span class="dial-mark dial-look" id="dial-look" title="台上这套的总价"><i></i><em>当前</em></span>
+            </div>
+            <input id="budget" type="range" min="40" max="200" step="5" value="120" aria-label="整套预算（美元）" aria-describedby="budget-hint">
+            <span class="dial-bubble" id="dial-bubble" aria-hidden="true">$120</span>
+          </div>
+          <div class="presets" id="presets" role="group" aria-label="预算快捷选择">
+            <button type="button" data-b="60"><b>$60</b>轻松入手</button>
+            <button type="button" data-b="100"><b>$100</b>日常刚好</button>
+            <button type="button" data-b="150"><b>$150</b>犒劳自己</button>
+            <button type="button" data-b="200"><b>$200</b>不设上限</button>
+          </div>
+          <p class="budget-hint" id="budget-hint" aria-live="polite"></p>
+          <p class="fine">模拟价格，单位美元。</p>
+        </fieldset>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </form>
+      </aside>
+
+      <div class="stage-col">
+        <div class="stage" id="stage">
+          <div class="stage-light" aria-hidden="true"></div>
+          <div class="stage-figure" id="figure"></div>
+          <div class="stage-load" id="stage-load" role="status" aria-live="polite" hidden></div>
+          <div class="stage-foot">
+            <p class="stage-cap" id="stage-cap"></p>
+          </div>
+          <div class="stage-price" id="stage-price" aria-live="polite"></div>
+          <div class="stage-tools">
+            <button class="chip" type="button" id="spin">转一圈</button>
+            <button class="chip" type="button" id="next-look">换一套</button>
+          </div>
+        </div>
+        <div class="wardrobe" aria-labelledby="wardrobe-title">
+          <div class="wardrobe-head"><h3 id="wardrobe-title">换一套</h3><p class="fine">按你选的场景、风格和预算排好了，点一套模特就换上。</p></div>
+          <div class="wtabs wtabs-g" id="wtabs" role="tablist" aria-label="模特"></div>
+          <div class="wlist llist" id="wlist" role="list"></div>
+          <p class="fine">模特和衣服都由 AI 按商品示意图生成（Meshy 图生 3D），是虚构示意，颜色和版型以商品图为准。</p>
+        </div>
+      </div>
+
+      <div class="board-col">
+        <section class="board" id="board" aria-live="polite" aria-label="你的搭配">
+          <div class="board-empty" id="board-empty">
+            <div class="rod" aria-hidden="true"></div>
+            <p class="board-empty-title">还没选穿搭</p>
+            <p>从舞台下方的“换一套”里挑一套就行。</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- 惊喜盒：开奖区 -->
+  <section class="drop" id="drop" aria-labelledby="drop-title">
+    <div class="drop-dim" aria-hidden="true"></div>
+    <div class="drop-copy">
+      <h2 id="drop-title">开一个惊喜盒</h2>
+      <p id="drop-hint">先挑一个盒子。每开一盒用掉 1 次机会，盒子里有什么由服务器按公示概率决定，挑哪一盒、穿什么都不影响结果。</p>
+      <div class="drop-actions">
+        <button class="btn btn-tape" id="draw-btn" type="button">开这一盒</button>
+        <button class="btn btn-ghost" id="skip-anim" type="button" hidden>跳过动画</button>
+      </div>
+      <p class="drop-status" id="drop-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="box-stage" id="box-stage">
+      <div class="rays" aria-hidden="true"></div>
+      <div class="boxes" id="boxes" role="radiogroup" aria-label="选一个盒子"></div>
+      <div class="card-out" id="card-out"></div>
+    </div>
+  </section>
+
+  <!-- 我的衣橱：回访理由 -->
+  <section class="closet reveal" id="closet" aria-labelledby="closet-title">
+    <div class="closet-head">
+      <div>
+        <h2 id="closet-title">我的衣橱</h2>
+        <p id="closet-sub">每开一个惊喜盒，台上那一套的穿搭卡就会收进衣橱。四个场景都集齐，会点亮“全场景玩家”徽章（徽章只是收藏，不兑换奖励）。</p>
+      </div>
+      <div class="badges" id="badges" aria-label="场景收集进度"></div>
+    </div>
+    <div class="closet-list" id="closet-list"></div>
+  </section>
+
+  <!-- 活动规则 -->
+  <section class="rules reveal" id="rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">活动规则</h2>
+    <div class="bento">
+      <article class="tile tile-time"><h3>活动时间</h3><p id="r-time">读取中</p><p class="tile-big" id="r-countdown"></p></article>
+      <article class="tile tile-limit"><h3>参与次数</h3><p class="tile-big" id="r-draws">–</p><p id="r-limit">读取中</p></article>
+      <article class="tile tile-odds"><h3>奖品、概率和名额</h3><table class="odds" id="r-odds"><thead><tr><th scope="col">奖品</th><th scope="col">概率</th><th scope="col">剩余名额</th></tr></thead><tbody></tbody></table></article>
+      <article class="tile tile-fair"><h3>结果怎么定</h3><p>每次开奖由服务器按上面的概率独立抽取，搭配内容不影响结果。某档抢光后，抽中该档按未中奖处理，不会改发其他档。</p></article>
+      <article class="tile tile-err"><h3>网络出错时</h3><p>页面会记下这次开奖的编号。用同一编号重新查询，只会拿到同一个结果，不会多扣次数。</p></article>
+      <article class="tile tile-me"><h3>我的记录</h3><p id="r-me">读取中</p><ul id="r-prizes" class="prize-list"></ul></article>
+    </div>
+    <p class="fine rules-fine">本页的商品、价格、活动和奖励都是虚构演示，不能购买或兑换。</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="logo" href="#top">Look<b>Drop</b></a>
+  <span>虚构活动体验版。3D 模特与单品模型由 Meshy 图生 3D 生成（Private 授权）</span>
+</footer>
+
+<!-- 移动端底部操作条 -->
+<div class="dock" id="dock">
+  <span id="dock-text">剩余 – 次</span>
+  <a class="btn btn-tape" id="dock-btn" href="#studio">开始搭配</a>
+</div>
+
+<!-- 结果弹层 -->
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <button class="sheet-close" id="sheet-close" type="button" aria-label="关闭">×</button>
+  <div id="sheet-body"></div>
+</dialog>
+
+<!-- 商品详情 -->
+<dialog class="sheet" id="detail" aria-label="单品详情">
+  <button class="sheet-close" data-close type="button" aria-label="关闭">×</button>
+  <div id="detail-body"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+<script type="module" src="stage3d.js"></script>
+<script src="share-api.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

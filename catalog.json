@@ -1,0 +1,740 @@
+[
+  {
+    "item_id": "C001",
+    "name_zh": "燕麦色法式碎花连衣裙",
+    "name_en": "Oatmeal French Floral Midi Dress",
+    "category": "女装",
+    "price_usd": "20.99",
+    "orig_price_usd": "25.99",
+    "color": "燕麦色",
+    "image_placeholder": "【占位图】燕麦色·法式碎花连衣裙·平铺正面图，户外街景",
+    "tags": "通勤|约会|春夏|高评分|限时低价",
+    "rating": "4.8",
+    "role": "dress",
+    "scenes": [
+      "通勤",
+      "周末",
+      "派对"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "中性浅色",
+    "price": 20.99
+  },
+  {
+    "item_id": "C002",
+    "name_zh": "酒红高腰阔腿西装裤",
+    "name_en": "Burgundy High-Waist Wide-Leg Trousers",
+    "category": "女装",
+    "price_usd": "22.99",
+    "orig_price_usd": "29.99",
+    "color": "酒红",
+    "image_placeholder": "【占位图】酒红·高腰阔腿西装裤·场景图，居家场景",
+    "tags": "通勤|显瘦|四季|小众设计",
+    "rating": "3.9",
+    "role": "bottom",
+    "scenes": [
+      "通勤"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "深色",
+    "price": 22.99
+  },
+  {
+    "item_id": "C003",
+    "name_zh": "燕麦色针织开衫",
+    "name_en": "Oatmeal Knit Cardigan",
+    "category": "女装",
+    "price_usd": "18.99",
+    "orig_price_usd": "28.99",
+    "color": "燕麦色",
+    "image_placeholder": "【占位图】燕麦色·针织开衫·模特上身正面图，居家场景",
+    "tags": "叠穿|秋冬|百搭|可机洗",
+    "rating": "4.0",
+    "role": "outer",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "中性浅色",
+    "price": 18.99
+  },
+  {
+    "item_id": "C004",
+    "name_zh": "墨绿缎面衬衫",
+    "name_en": "Forest Green Satin Button-Up Shirt",
+    "category": "女装",
+    "price_usd": "23.99",
+    "orig_price_usd": "28.99",
+    "color": "墨绿",
+    "image_placeholder": "【占位图】墨绿·缎面衬衫·场景图，居家场景",
+    "tags": "通勤|派对|四季|送礼推荐|大促爆款",
+    "rating": "4.0",
+    "role": "top",
+    "scenes": [
+      "通勤",
+      "派对"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "深色",
+    "price": 23.99
+  },
+  {
+    "item_id": "C005",
+    "name_zh": "薰衣草紫长袖针织连衣裙",
+    "name_en": "Lavender Long-Sleeve Knit Maxi Dress",
+    "category": "女装",
+    "price_usd": "29.99",
+    "orig_price_usd": "35.99",
+    "color": "薰衣草紫",
+    "image_placeholder": "【占位图】薰衣草紫·长袖针织连衣裙·平铺正面图，纯白背景",
+    "tags": "长款|秋冬|宽松|限时低价",
+    "rating": "4.7",
+    "role": "dress",
+    "scenes": [],
+    "styles": [],
+    "color_group": "柔和色",
+    "price": 29.99
+  },
+  {
+    "item_id": "C006",
+    "name_zh": "墨绿百褶半身长裙",
+    "name_en": "Forest Green Pleated Maxi Skirt",
+    "category": "女装",
+    "price_usd": "17.99",
+    "orig_price_usd": "26.99",
+    "color": "墨绿",
+    "image_placeholder": "【占位图】墨绿·百褶半身长裙·细节特写，户外街景",
+    "tags": "长款|通勤|四季|大促爆款",
+    "rating": "4.7",
+    "role": "bottom",
+    "scenes": [
+      "通勤"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "深色",
+    "price": 17.99
+  },
+  {
+    "item_id": "C007",
+    "name_zh": "藏青短款羽绒服",
+    "name_en": "Navy Cropped Puffer Jacket",
+    "category": "女装",
+    "price_usd": "54.99",
+    "orig_price_usd": "65.99",
+    "color": "藏青",
+    "image_placeholder": "【占位图】藏青·短款羽绒服·模特上身正面图，节日布景",
+    "tags": "保暖|秋冬|出行|小众设计|新品",
+    "rating": "4.6",
+    "role": "outer",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "深色",
+    "price": 54.99
+  },
+  {
+    "item_id": "C008",
+    "name_zh": "焦糖亮片派对上衣",
+    "name_en": "Caramel Sequin Party Top",
+    "category": "女装",
+    "price_usd": "16.99",
+    "orig_price_usd": "22.99",
+    "color": "焦糖",
+    "image_placeholder": "【占位图】焦糖·亮片派对上衣·细节特写，户外街景",
+    "tags": "派对|节日|夜晚|可机洗|限时低价",
+    "rating": "4.1",
+    "role": "top",
+    "scenes": [
+      "派对"
+    ],
+    "styles": [
+      "浪漫"
+    ],
+    "color_group": "暖色",
+    "price": 16.99
+  },
+  {
+    "item_id": "C009",
+    "name_zh": "藏青亚麻度假套装",
+    "name_en": "Navy Linen Vacation Set",
+    "category": "女装",
+    "price_usd": "27.99",
+    "orig_price_usd": "41.99",
+    "color": "藏青",
+    "image_placeholder": "【占位图】藏青·亚麻度假套装·模特上身正面图，纯白背景",
+    "tags": "度假|海边|春夏|大促爆款|送礼推荐",
+    "rating": "4.4",
+    "role": "dress",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [],
+    "color_group": "深色",
+    "price": 27.99
+  },
+  {
+    "item_id": "C010",
+    "name_zh": "浅粉羊毛混纺大衣",
+    "name_en": "Blush Wool-Blend Long Coat",
+    "category": "女装",
+    "price_usd": "48.99",
+    "orig_price_usd": "73.99",
+    "color": "浅粉",
+    "image_placeholder": "【占位图】浅粉·羊毛混纺大衣·平铺正面图，居家场景",
+    "tags": "通勤|秋冬|质感|小众设计",
+    "rating": "4.9",
+    "role": "outer",
+    "scenes": [
+      "通勤"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "柔和色",
+    "price": 48.99
+  },
+  {
+    "item_id": "C011",
+    "name_zh": "墨绿重磅纯棉T恤",
+    "name_en": "Forest Green Heavyweight Cotton Tee",
+    "category": "男装",
+    "price_usd": "11.99",
+    "orig_price_usd": "14.99",
+    "color": "墨绿",
+    "image_placeholder": "【占位图】墨绿·重磅纯棉T恤·细节特写，纯白背景",
+    "tags": "百搭|基础款|四季|新品",
+    "rating": "3.9",
+    "role": "top",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "深色",
+    "price": 11.99
+  },
+  {
+    "item_id": "C012",
+    "name_zh": "藏青工装束脚裤",
+    "name_en": "Navy Cargo Jogger Pants",
+    "category": "男装",
+    "price_usd": "18.99",
+    "orig_price_usd": "18.99",
+    "color": "藏青",
+    "image_placeholder": "【占位图】藏青·工装束脚裤·平铺正面图，户外街景",
+    "tags": "街头|出行|四季|小众设计",
+    "rating": "4.1",
+    "role": "bottom",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "深色",
+    "price": 18.99
+  },
+  {
+    "item_id": "C013",
+    "name_zh": "雾霾蓝牛津纺衬衫",
+    "name_en": "Dusty Blue Oxford Shirt",
+    "category": "男装",
+    "price_usd": "17.99",
+    "orig_price_usd": "23.99",
+    "color": "雾霾蓝",
+    "image_placeholder": "【占位图】雾霾蓝·牛津纺衬衫·平铺正面图，节日布景",
+    "tags": "通勤|商务休闲|四季|大促爆款",
+    "rating": "4.3",
+    "role": "top",
+    "scenes": [
+      "通勤"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "柔和色",
+    "price": 17.99
+  },
+  {
+    "item_id": "C014",
+    "name_zh": "藏青连帽卫衣",
+    "name_en": "Navy Pullover Hoodie",
+    "category": "男装",
+    "price_usd": "17.99",
+    "orig_price_usd": "21.99",
+    "color": "藏青",
+    "image_placeholder": "【占位图】藏青·连帽卫衣·平铺正面图，浅米色背景",
+    "tags": "街头|秋冬|百搭|高评分",
+    "rating": "4.8",
+    "role": "top",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约",
+      "活力"
+    ],
+    "color_group": "深色",
+    "price": 17.99
+  },
+  {
+    "item_id": "C015",
+    "name_zh": "燕麦色轻薄夹克",
+    "name_en": "Oatmeal Lightweight Bomber Jacket",
+    "category": "男装",
+    "price_usd": "27.99",
+    "orig_price_usd": "36.99",
+    "color": "燕麦色",
+    "image_placeholder": "【占位图】燕麦色·轻薄夹克·平铺正面图，居家场景",
+    "tags": "出行|春秋|街头|可机洗|新品",
+    "rating": "3.8",
+    "role": "outer",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "中性浅色",
+    "price": 27.99
+  },
+  {
+    "item_id": "C016",
+    "name_zh": "焦糖直筒牛仔裤",
+    "name_en": "Caramel Straight-Fit Jeans",
+    "category": "男装",
+    "price_usd": "26.99",
+    "orig_price_usd": "40.99",
+    "color": "焦糖",
+    "image_placeholder": "【占位图】焦糖·直筒牛仔裤·场景图，节日布景",
+    "tags": "百搭|四季|基础款|送礼推荐",
+    "rating": "4.9",
+    "role": "bottom",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "暖色",
+    "price": 26.99
+  },
+  {
+    "item_id": "C017",
+    "name_zh": "浅粉宽松亚麻衬衫",
+    "name_en": "Blush Relaxed Linen Shirt",
+    "category": "男装",
+    "price_usd": "30.99",
+    "orig_price_usd": "40.99",
+    "color": "浅粉",
+    "image_placeholder": "【占位图】浅粉·宽松亚麻衬衫·平铺正面图，户外街景",
+    "tags": "度假|宽松|春夏|大促爆款",
+    "rating": "3.9",
+    "role": "top",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [],
+    "color_group": "柔和色",
+    "price": 30.99
+  },
+  {
+    "item_id": "C018",
+    "name_zh": "象牙白针织Polo衫",
+    "name_en": "Ivory Knit Polo Shirt",
+    "category": "男装",
+    "price_usd": "22.99",
+    "orig_price_usd": "29.99",
+    "color": "象牙白",
+    "image_placeholder": "【占位图】象牙白·针织Polo衫·场景图，节日布景",
+    "tags": "商务休闲|春夏|质感|送礼推荐",
+    "rating": "4.0",
+    "role": "top",
+    "scenes": [
+      "通勤"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "中性浅色",
+    "price": 22.99
+  },
+  {
+    "item_id": "C025",
+    "name_zh": "浅灰厚底休闲运动鞋",
+    "name_en": "Light Grey Chunky Casual Sneakers",
+    "category": "鞋履",
+    "price_usd": "37.99",
+    "orig_price_usd": "45.99",
+    "color": "浅灰",
+    "image_placeholder": "【占位图】浅灰·厚底休闲运动鞋·细节特写，户外街景",
+    "tags": "增高|百搭|四季|热卖|小众设计",
+    "rating": "4.1",
+    "role": "shoes",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "中性浅色",
+    "price": 37.99
+  },
+  {
+    "item_id": "C026",
+    "name_zh": "燕麦色尖头低跟单鞋",
+    "name_en": "Oatmeal Pointed Kitten-Heel Pumps",
+    "category": "鞋履",
+    "price_usd": "26.99",
+    "orig_price_usd": "35.99",
+    "color": "燕麦色",
+    "image_placeholder": "【占位图】燕麦色·尖头低跟单鞋·平铺正面图，节日布景",
+    "tags": "通勤|约会|四季|新品|限时低价",
+    "rating": "3.9",
+    "role": "shoes",
+    "scenes": [
+      "通勤",
+      "周末",
+      "派对"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "中性浅色",
+    "price": 26.99
+  },
+  {
+    "item_id": "C027",
+    "name_zh": "浅粉毛绒居家拖鞋",
+    "name_en": "Blush Fluffy House Slippers",
+    "category": "鞋履",
+    "price_usd": "10.99",
+    "orig_price_usd": "13.99",
+    "color": "浅粉",
+    "image_placeholder": "【占位图】浅粉·毛绒居家拖鞋·场景图，纯白背景",
+    "tags": "居家|秋冬|舒适|送礼推荐",
+    "rating": "4.7",
+    "role": "shoes",
+    "scenes": [],
+    "styles": [],
+    "color_group": "柔和色",
+    "price": 10.99
+  },
+  {
+    "item_id": "C028",
+    "name_zh": "浅粉切尔西短靴",
+    "name_en": "Blush Chelsea Ankle Boots",
+    "category": "鞋履",
+    "price_usd": "38.99",
+    "orig_price_usd": "38.99",
+    "color": "浅粉",
+    "image_placeholder": "【占位图】浅粉·切尔西短靴·平铺正面图，节日布景",
+    "tags": "秋冬|通勤|百搭|小众设计|送礼推荐",
+    "rating": "4.2",
+    "role": "shoes",
+    "scenes": [
+      "通勤",
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "柔和色",
+    "price": 38.99
+  },
+  {
+    "item_id": "C029",
+    "name_zh": "薰衣草紫编织平底凉鞋",
+    "name_en": "Lavender Woven Flat Sandals",
+    "category": "鞋履",
+    "price_usd": "16.99",
+    "orig_price_usd": "20.99",
+    "color": "薰衣草紫",
+    "image_placeholder": "【占位图】薰衣草紫·编织平底凉鞋·细节特写，居家场景",
+    "tags": "度假|春夏|海边|新品|大促爆款",
+    "rating": "4.3",
+    "role": "shoes",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [],
+    "color_group": "柔和色",
+    "price": 16.99
+  },
+  {
+    "item_id": "C030",
+    "name_zh": "浅灰透气跑步鞋",
+    "name_en": "Light Grey Breathable Running Shoes",
+    "category": "鞋履",
+    "price_usd": "29.99",
+    "orig_price_usd": "44.99",
+    "color": "浅灰",
+    "image_placeholder": "【占位图】浅灰·透气跑步鞋·模特上身正面图，纯白背景",
+    "tags": "运动|透气|四季|限时低价|大促爆款",
+    "rating": "4.9",
+    "role": "shoes",
+    "scenes": [
+      "运动"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "中性浅色",
+    "price": 29.99
+  },
+  {
+    "item_id": "C031",
+    "name_zh": "酒红大容量托特包",
+    "name_en": "Burgundy Oversized Tote Bag",
+    "category": "箱包配饰",
+    "price_usd": "14.99",
+    "orig_price_usd": "22.99",
+    "color": "酒红",
+    "image_placeholder": "【占位图】酒红·大容量托特包·细节特写，浅米色背景",
+    "tags": "通勤|大容量|百搭|限时低价|可机洗",
+    "rating": "4.5",
+    "role": "accessory",
+    "scenes": [
+      "通勤",
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "深色",
+    "price": 14.99
+  },
+  {
+    "item_id": "C032",
+    "name_zh": "芥末黄链条斜挎小包",
+    "name_en": "Mustard Chain Crossbody Bag",
+    "category": "箱包配饰",
+    "price_usd": "17.99",
+    "orig_price_usd": "17.99",
+    "color": "芥末黄",
+    "image_placeholder": "【占位图】芥末黄·链条斜挎小包·细节特写，纯白背景",
+    "tags": "约会|派对|百搭|高评分|大促爆款",
+    "rating": "4.8",
+    "role": "accessory",
+    "scenes": [
+      "周末",
+      "派对"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "暖色",
+    "price": 17.99
+  },
+  {
+    "item_id": "C033",
+    "name_zh": "墨绿真丝质感方巾",
+    "name_en": "Forest Green Satin Square Scarf",
+    "category": "箱包配饰",
+    "price_usd": "9.99",
+    "orig_price_usd": "11.99",
+    "color": "墨绿",
+    "image_placeholder": "【占位图】墨绿·真丝质感方巾·细节特写，户外街景",
+    "tags": "点缀|节日|四季|大促爆款|可机洗",
+    "rating": "4.5",
+    "role": "accessory",
+    "scenes": [
+      "派对"
+    ],
+    "styles": [
+      "浪漫"
+    ],
+    "color_group": "深色",
+    "price": 9.99
+  },
+  {
+    "item_id": "C034",
+    "name_zh": "藏青印花长围巾",
+    "name_en": "Navy Printed Long Scarf",
+    "category": "箱包配饰",
+    "price_usd": "10.99",
+    "orig_price_usd": "10.99",
+    "color": "藏青",
+    "image_placeholder": "【占位图】藏青·印花长围巾·模特上身正面图，户外街景",
+    "tags": "秋冬|保暖|百搭|可机洗|小众设计",
+    "rating": "4.1",
+    "role": "accessory",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "深色",
+    "price": 10.99
+  },
+  {
+    "item_id": "C035",
+    "name_zh": "薰衣草紫极简金属手表",
+    "name_en": "Lavender Minimalist Metal Watch",
+    "category": "箱包配饰",
+    "price_usd": "23.99",
+    "orig_price_usd": "28.99",
+    "color": "薰衣草紫",
+    "image_placeholder": "【占位图】薰衣草紫·极简金属手表·模特上身正面图，节日布景",
+    "tags": "送礼|通勤|质感|高评分",
+    "rating": "4.3",
+    "role": "accessory",
+    "scenes": [
+      "通勤"
+    ],
+    "styles": [
+      "简约",
+      "浪漫"
+    ],
+    "color_group": "柔和色",
+    "price": 23.99
+  },
+  {
+    "item_id": "C036",
+    "name_zh": "墨绿珍珠耳环套装",
+    "name_en": "Forest Green Faux Pearl Earring Set",
+    "category": "箱包配饰",
+    "price_usd": "4.99",
+    "orig_price_usd": "6.99",
+    "color": "墨绿",
+    "image_placeholder": "【占位图】墨绿·珍珠耳环套装·平铺正面图，居家场景",
+    "tags": "送礼|约会|点缀|新品",
+    "rating": "4.7",
+    "role": "accessory",
+    "scenes": [
+      "周末",
+      "派对"
+    ],
+    "styles": [
+      "浪漫"
+    ],
+    "color_group": "深色",
+    "price": 4.99
+  },
+  {
+    "item_id": "C038",
+    "name_zh": "浅灰针织毛线帽",
+    "name_en": "Light Grey Ribbed Beanie",
+    "category": "箱包配饰",
+    "price_usd": "4.99",
+    "orig_price_usd": "5.99",
+    "color": "浅灰",
+    "image_placeholder": "【占位图】浅灰·针织毛线帽·细节特写，纯白背景",
+    "tags": "秋冬|保暖|百搭|送礼推荐|热卖",
+    "rating": "4.5",
+    "role": "accessory",
+    "scenes": [
+      "周末"
+    ],
+    "styles": [
+      "简约"
+    ],
+    "color_group": "中性浅色",
+    "price": 4.99
+  },
+  {
+    "item_id": "C039",
+    "name_zh": "浅灰高腰瑜伽裤",
+    "name_en": "Light Grey High-Rise Yoga Leggings",
+    "category": "运动户外",
+    "price_usd": "17.99",
+    "orig_price_usd": "21.99",
+    "color": "浅灰",
+    "image_placeholder": "【占位图】浅灰·高腰瑜伽裤·平铺正面图，户外街景",
+    "tags": "运动|显瘦|四季|新品",
+    "rating": "4.3",
+    "role": "bottom",
+    "scenes": [
+      "运动"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "中性浅色",
+    "price": 17.99
+  },
+  {
+    "item_id": "C040",
+    "name_zh": "薰衣草紫速干运动T恤",
+    "name_en": "Lavender Quick-Dry Training Tee",
+    "category": "运动户外",
+    "price_usd": "15.99",
+    "orig_price_usd": "15.99",
+    "color": "薰衣草紫",
+    "image_placeholder": "【占位图】薰衣草紫·速干运动T恤·模特上身正面图，纯白背景",
+    "tags": "运动|透气|春夏|小众设计",
+    "rating": "4.7",
+    "role": "top",
+    "scenes": [
+      "运动"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "柔和色",
+    "price": 15.99
+  },
+  {
+    "item_id": "C041",
+    "name_zh": "芥末黄防晒皮肤衣",
+    "name_en": "Mustard UV Protection Jacket",
+    "category": "运动户外",
+    "price_usd": "19.99",
+    "orig_price_usd": "19.99",
+    "color": "芥末黄",
+    "image_placeholder": "【占位图】芥末黄·防晒皮肤衣·场景图，浅米色背景",
+    "tags": "户外|防晒|春夏|送礼推荐|小众设计",
+    "rating": "4.2",
+    "role": "outer",
+    "scenes": [
+      "运动"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "暖色",
+    "price": 19.99
+  },
+  {
+    "item_id": "C042",
+    "name_zh": "薰衣草紫运动文胸",
+    "name_en": "Lavender Supportive Sports Bra",
+    "category": "运动户外",
+    "price_usd": "11.99",
+    "orig_price_usd": "11.99",
+    "color": "薰衣草紫",
+    "image_placeholder": "【占位图】薰衣草紫·运动文胸·平铺正面图，户外街景",
+    "tags": "运动|健身|四季|高评分",
+    "rating": "4.7",
+    "role": "inner",
+    "scenes": [
+      "运动"
+    ],
+    "styles": [
+      "活力"
+    ],
+    "color_group": "柔和色",
+    "price": 11.99
+  }
+]
